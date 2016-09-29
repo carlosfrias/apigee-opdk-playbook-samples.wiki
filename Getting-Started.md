@@ -7,8 +7,11 @@ I found it useful to create an Ansible configuration file that configures my env
 
 # Folder Locations
 `mkdir -p ~/.ansible/configurations`
+
 `mkdir -p ~/.ansible/inventory`
+
 `mkdir -p ~/.apigee`
+
 
 
 
